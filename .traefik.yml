@@ -1,0 +1,6 @@
+displayName: Request ID Plugin
+type: middleware
+import: github.com/Certus-Team/traefik-request-id-plugin
+summary: Adds X-Request-Id header to requests
+testData:
+  headerName: X-Request-Id
